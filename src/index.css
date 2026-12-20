@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Token Ledger Jade (mode terang). Mode gelap belum dipakai di v1. */
+@theme {
+  --color-primary: #00543d;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #0d6e52;
+  --color-secondary: #904d00;
+  --color-error: #ba1a1a;
+  --color-surface: #eefdf5;
+  --color-surface-lowest: #ffffff;
+  --color-surface-low: #e8f7ef;
+  --color-on-surface: #111e19;
+  --color-on-surface-variant: #3f4944;
+  --color-outline-variant: #bec9c2;
+  --color-status-pending-bg: #fef3c7;
+  --color-status-pending-fg: #92400e;
+  --color-status-processing-bg: #dbeafe;
+  --color-status-processing-fg: #1e40af;
+  --color-status-completed-bg: #d1fae5;
+  --color-status-completed-fg: #065f46;
+  --color-status-cancelled-bg: #e5e7eb;
+  --color-status-cancelled-fg: #374151;
+  --color-status-refunded-bg: #fee2e2;
+  --color-status-refunded-fg: #991b1b;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+body {
+  @apply bg-surface font-body text-on-surface;
+}
