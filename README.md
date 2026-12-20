@@ -115,5 +115,3 @@ src/
   ui/       halaman dan komponen + tes
 docs/screenshots/   gambar untuk README
 ```
-#   D i g i t a l - O r d e r  
- 
