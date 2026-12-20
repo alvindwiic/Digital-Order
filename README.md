@@ -2,7 +2,7 @@
 
 Aplikasi back-office untuk toko produk digital (top-up game, voucher, template desain): mengelola katalog, memproses pesanan dari menunggu sampai selesai atau refund, menghitung laba bersih per transaksi secara langsung, dan mencatat setiap perubahan status di audit log. Dibuat dengan **React + TypeScript (strict)**; data v1 tersimpan di browser (localStorage) dengan seed data siap pakai.
 
-**Demo:** tautan menyusul setelah deploy.
+# Demo: https://digital-order-five.vercel.app
 
 ## Tampilan
 
